@@ -26,8 +26,8 @@
     "@proofdesk/service": "workspace:*",
     "@proofdesk/simulator": "workspace:*",
     "@proofdesk/telemetry": "workspace:*",
-    "@testcontainers/postgresql": "12.2.1",
-    "kysely": "0.29.9",
+    "@testcontainers/postgresql": "12.2.3",
+    "kysely": "0.29.10",
     "zod": "4.6.7"
   }
 }
