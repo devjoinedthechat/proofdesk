@@ -15,7 +15,7 @@
     "@proofdesk/service": "workspace:*",
     "@proofdesk/telemetry": "workspace:*",
     "hono": "4.13.18",
-    "kysely": "0.29.9",
+    "kysely": "0.29.10",
     "zod": "4.6.7"
   }
 }

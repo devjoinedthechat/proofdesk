@@ -10,8 +10,8 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
-    "dbmate": "2.38.1",
-    "kysely": "0.29.9",
+    "dbmate": "2.39.0",
+    "kysely": "0.29.10",
     "pg": "8.23.1"
   },
   "devDependencies": {
