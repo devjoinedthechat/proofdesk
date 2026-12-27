@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@proofdesk/identity": "workspace:*",
     "@proofdesk/service": "workspace:*",
     "@proofdesk/telemetry": "workspace:*",

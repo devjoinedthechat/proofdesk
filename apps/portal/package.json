@@ -15,9 +15,9 @@
     "@proofdesk/identity": "workspace:*",
     "@proofdesk/service": "workspace:*",
     "@proofdesk/telemetry": "workspace:*",
-    "@temporalio/client": "1.25.0",
+    "@temporalio/client": "1.28.0",
     "hono": "4.13.18",
-    "kysely": "0.29.9",
+    "kysely": "0.29.10",
     "zod": "4.6.7"
   }
 }
